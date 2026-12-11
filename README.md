@@ -9,6 +9,8 @@ Ce dépôt contient **mon TP de la séance 5**. Deux notebooks, à faire **dans 
 | **1** | **Partie 1 · Pratiquer** : 24 exercices en 5 parties : Figure et Axes, habiller, types de graphiques, Seaborn, communiquer | environ 2 h | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yelallioui/python-for-ds-s05/blob/main/tp-seance-05.ipynb) |
 | **2** | **Partie 2 · Mini‑projet Titanic** : quatre figures qui concluent, quatre constats chiffrés, puis écrire les figures et `s5_constats.csv` | environ 1 h | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yelallioui/python-for-ds-s05/blob/main/mini-projet-05/mini-projet-05.ipynb) |
 
+📽️ **Diapos de la séance** : [les feuilleter sur la page du cours](https://yelallioui.github.io/python-for-ds/#diapos-s5) ou [télécharger le PDF](https://yelallioui.github.io/python-for-ds/presentations/Diapos-S5-Voir.pdf). Les notebooks y renvoient par numéro de diapo.
+
 ---
 
 ## 🚀 Pour commencer : 3 étapes
